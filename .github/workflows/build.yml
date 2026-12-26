@@ -1,0 +1,19 @@
+name: Build mod
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+      - name: Add Stardew build environment
+        uses: Pathoschild/SMAPI-ModBuildWorkflow/add-build-environment@v1
+      - name: Build mod
+        run: dotnet build CabinUpgradePatch/CabinUpgradePatch.csproj --configuration Release
+      - name: Upload mod ZIP
+        uses: Pathoschild/SMAPI-ModBuildWorkflow/upload-release-artifacts@v1
+        with:
+          create_attestations: false
