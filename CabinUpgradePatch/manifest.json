@@ -1,0 +1,9 @@
+{
+  "Name": "Cabin Upgrade Patch",
+  "Author": "Personal",
+  "Version": "%ProjectVersion%",
+  "Description": "Adds a safe Robin menu path to upgrade an offline farmhand Cabin while preserving its Cabin identity and native house-upgrade sequence.",
+  "UniqueID": "Personal.CabinUpgradePatch",
+  "EntryDll": "CabinUpgradePatch.dll",
+  "MinimumApiVersion": "4.3.2"
+}
